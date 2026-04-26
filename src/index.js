@@ -152,6 +152,9 @@ app.put("/update/:id", verifyToken, async (req, res) => {
     );
 });
 
+app.post("/login", (req, res) => {
+    res.send("Login route working");
+});
 
 app.listen(port, () => {
     console.log(`Server running on port ${port}`);
